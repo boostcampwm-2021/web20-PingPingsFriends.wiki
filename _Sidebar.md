@@ -18,13 +18,13 @@
 </ul>
 <h1>컨벤션</h1>
 <ul>
-  <li><a href=""></a>Naming Convention</li>
-  <li><a href=""></a>Commit Convention</li>
-  <li><a href=""></a>Git branch strategy</li>
+  <li><a href="">Naming Convention</a></li>
+  <li><a href="">Commit Convention</a></li>
+  <li><a href="">Git branch strategy</a></li>
 </ul>
 <h1>데일리 스크럼</h1>
 <ul>
-  <li><a href=""></a></li>
+  <li><a href="">20211026</a></li>
 </ul>
 <h1>스프린트</h1>
 <ul>
