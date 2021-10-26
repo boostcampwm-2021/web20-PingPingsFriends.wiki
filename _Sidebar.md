@@ -22,10 +22,6 @@
   <li><a href="">Commit Convention</a></li>
   <li><a href="">Git branch strategy</a></li>
 </ul>
-<h1>데일리 스크럼</h1>
-<ul>
-  <li><a href="">20211026</a></li>
-</ul>
 <h1>스프린트</h1>
 <ul>
   <li><a href="">week1</a></li>
@@ -58,4 +54,8 @@
   <li><a href="">week6</a></li>
   <li><a href="">week7</a></li>
   <li><a href="">week8</a></li>
+</ul>
+<h1>데일리 스크럼</h1>
+<ul>
+  <li><a href="">20211026</a></li>
 </ul>
