@@ -24,7 +24,7 @@
 </ul>
 <h1>스프린트</h1>
 <ul>
-  <li><a href="">week1</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/week1_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">week1</a></li>
   <li><a href="">week2</a></li>
   <li><a href="">week3</a></li>
   <li><a href="">week4</a></li>
