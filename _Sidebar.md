@@ -1,10 +1,12 @@
-<h1><a href="">Home</a></h1>
+<h1><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki">Home</a></h1>
 
 <h1>그라운드 룰</h1>
 <ul>
-  <li><a href="">행동규범</a></li>
-  <li><a href="">마인드셋</a></li>
-  <li><a href="">etc</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/행동규범">행동규범</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/마인드셋">마인드셋</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/코드 리뷰 방식">코드 리뷰 방식</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/회의 진행 방식">회의 진행 방식</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/추가 룰">추가 룰</a></li>
 </ul>
 
 <h1>기획</h1>
@@ -24,7 +26,7 @@
 </ul>
 <h1>스프린트</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/week1_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">week1</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/week1_스프린트">week1</a></li>
   <li><a href="">week2</a></li>
   <li><a href="">week3</a></li>
   <li><a href="">week4</a></li>
@@ -51,5 +53,5 @@
 </ul>
 <h1>데일리 스크럼</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_10_26_%EC%8A%A4%ED%81%AC%EB%9F%BC">20211026</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_10_26_스크럼">20211026</a></li>
 </ul>
