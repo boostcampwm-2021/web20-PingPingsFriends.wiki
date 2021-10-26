@@ -30,8 +30,6 @@
   <li><a href="">week4</a></li>
   <li><a href="">week5</a></li>
   <li><a href="">week6</a></li>
-  <li><a href="">week7</a></li>
-  <li><a href="">week8</a></li>
 </ul>
 <h1>주간 회고록</h1>
 <ul>
@@ -41,8 +39,6 @@
   <li><a href="">week4</a></li>
   <li><a href="">week5</a></li>
   <li><a href="">week6</a></li>
-  <li><a href="">week7</a></li>
-  <li><a href="">week8</a></li>
 </ul>
 <h1>피어 세션</h1>
 <ul>
@@ -52,8 +48,6 @@
   <li><a href="">week4</a></li>
   <li><a href="">week5</a></li>
   <li><a href="">week6</a></li>
-  <li><a href="">week7</a></li>
-  <li><a href="">week8</a></li>
 </ul>
 <h1>데일리 스크럼</h1>
 <ul>
