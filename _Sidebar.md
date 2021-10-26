@@ -27,7 +27,7 @@
 <h1>스프린트</h1>
 
 <details> 
-<summary></summary> 
+<summary>weeks</summary> 
 
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/week1_스프린트">week1</a></li>
@@ -43,7 +43,7 @@
 <h1>주간 회고록</h1>
 
 <details> 
-<summary></summary> 
+<summary>weeks</summary> 
 
 <ul>
   <li><a href="">week1</a></li>
@@ -59,7 +59,7 @@
 <h1>피어 세션</h1>
 
 <details> 
-<summary></summary> 
+<summary>weeks</summary> 
 
 <ul>
   <li><a href="">week1</a></li>
@@ -76,7 +76,7 @@
 <h1>데일리 스크럼</h1>
 
 <details> 
-<summary></summary> 
+<summary>1주차</summary>
 
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_10_26_스크럼">20211026</a></li>
