@@ -51,5 +51,5 @@
 </ul>
 <h1>데일리 스크럼</h1>
 <ul>
-  <li><a href="">20211026</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_10_26_%EC%8A%A4%ED%81%AC%EB%9F%BC">20211026</a></li>
 </ul>
