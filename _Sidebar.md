@@ -26,9 +26,36 @@
 <ul>
   <li><a href=""></a></li>
 </ul>
+<h1>스프린트</h1>
+<ul>
+  <li><a href="">week1</a></li>
+  <li><a href="">week2</a></li>
+  <li><a href="">week3</a></li>
+  <li><a href="">week4</a></li>
+  <li><a href="">week5</a></li>
+  <li><a href="">week6</a></li>
+  <li><a href="">week7</a></li>
+  <li><a href="">week8</a></li>
+</ul>
+<h1>주간 회고록</h1>
+<ul>
+  <li><a href="">week1</a></li>
+  <li><a href="">week2</a></li>
+  <li><a href="">week3</a></li>
+  <li><a href="">week4</a></li>
+  <li><a href="">week5</a></li>
+  <li><a href="">week6</a></li>
+  <li><a href="">week7</a></li>
+  <li><a href="">week8</a></li>
+</ul>
 <h1>피어 세션</h1>
 <ul>
   <li><a href="">week1</a></li>
-  <li><a href="">week1</a></li>
-  <li><a href="">week1</a></li>
+  <li><a href="">week2</a></li>
+  <li><a href="">week3</a></li>
+  <li><a href="">week4</a></li>
+  <li><a href="">week5</a></li>
+  <li><a href="">week6</a></li>
+  <li><a href="">week7</a></li>
+  <li><a href="">week8</a></li>
 </ul>
