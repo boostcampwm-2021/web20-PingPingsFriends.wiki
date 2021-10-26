@@ -25,6 +25,10 @@
   <li><a href="">Git branch strategy</a></li>
 </ul>
 <h1>스프린트</h1>
+
+<details> 
+<summary></summary> 
+
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/week1_스프린트">week1</a></li>
   <li><a href="">week2</a></li>
@@ -33,7 +37,14 @@
   <li><a href="">week5</a></li>
   <li><a href="">week6</a></li>
 </ul>
+
+</details>
+
 <h1>주간 회고록</h1>
+
+<details> 
+<summary></summary> 
+
 <ul>
   <li><a href="">week1</a></li>
   <li><a href="">week2</a></li>
@@ -42,7 +53,14 @@
   <li><a href="">week5</a></li>
   <li><a href="">week6</a></li>
 </ul>
+
+</details>
+
 <h1>피어 세션</h1>
+
+<details> 
+<summary></summary> 
+
 <ul>
   <li><a href="">week1</a></li>
   <li><a href="">week2</a></li>
@@ -51,7 +69,17 @@
   <li><a href="">week5</a></li>
   <li><a href="">week6</a></li>
 </ul>
+
+</details>
+
+
 <h1>데일리 스크럼</h1>
+
+<details> 
+<summary></summary> 
+
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_10_26_스크럼">20211026</a></li>
 </ul>
+
+</details>
