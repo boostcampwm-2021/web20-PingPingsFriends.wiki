@@ -13,7 +13,7 @@
 <ul>
   <li><a href="">Architecture design</a></li>
   <li><a href="">feature list</a></li>
-  <li><a href="">backlog</a></li>
+  <li><a href="https://docs.google.com/spreadsheets/d/1JuHNzphMf3HiwtgcDRIWAFArV279GoTRCGKvZ-wtCQU/edit#gid=0">backlog</a></li>
   <li><a href="">API list</a></li>
   <li><a href="">UI/UX</a></li>
   <li><a href="">EERD</a></li>
