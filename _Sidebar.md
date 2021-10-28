@@ -15,7 +15,7 @@
   <li><a href="">feature list</a></li>
   <li><a href="https://docs.google.com/spreadsheets/d/1JuHNzphMf3HiwtgcDRIWAFArV279GoTRCGKvZ-wtCQU/edit#gid=0">backlog</a></li>
   <li><a href="">API list</a></li>
-  <li><a href="">UI/UX</a></li>
+  <li><a href="https://www.figma.com/file/wwXWnCKsbGFv9zrNYBJ9xA/%ED%95%91%ED%95%91%EC%9D%B4-%EC%B9%9C%EA%B5%AC%EB%93%A4">Figma</a></li>
   <li><a href="">EERD</a></li>
 </ul>
 <h1>컨벤션</h1>
