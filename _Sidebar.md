@@ -21,7 +21,7 @@
 <h1>컨벤션</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Naming-Convention">Naming Convention</a></li>
-  <li><a href="">Commit Convention</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Commit-Convention">Commit Convention</a></li>
   <li><a href="">Git branch strategy</a></li>
 </ul>
 <h1>스프린트</h1>
