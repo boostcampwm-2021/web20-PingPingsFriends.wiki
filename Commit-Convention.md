@@ -26,6 +26,8 @@
 
 
 ```
+// pull_request_template.md
+
 title : [W1][D3][징징이] 버튼 작업 완료
 
 ### 작업 내역
