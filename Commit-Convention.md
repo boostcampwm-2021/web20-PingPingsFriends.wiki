@@ -13,3 +13,14 @@
     footer
     Closes/Resolves: #issueNumber
     ```
+
+### PR 컨벤션
+
+[Creating a pull request template for your repository - GitHub Docs](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository#adding-a-pull-request-template)
+
+- 제목 : [W1][D1][nickname] 작업
+    - ex) [W2][D3][징징이] 버튼
+- 작업 내역
+- 고민 및 해결
+- (필요시) 데모 이미지
+- PR template 지정
