@@ -46,7 +46,7 @@
 <summary>weeks</summary> 
 
 <ul>
-  <li><a href="">week1</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Week1-회고록">week1</a></li>
   <li><a href="">week2</a></li>
   <li><a href="">week3</a></li>
   <li><a href="">week4</a></li>
