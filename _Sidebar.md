@@ -31,7 +31,7 @@
 
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/week1_스프린트">week1</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Week2-스프린트">week2</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Week2_스프린트">week2</a></li>
   <li><a href="">week3</a></li>
   <li><a href="">week4</a></li>
   <li><a href="">week5</a></li>
