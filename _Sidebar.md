@@ -13,7 +13,7 @@
 <ul>
   <li><a href="https://www.figma.com/file/wwXWnCKsbGFv9zrNYBJ9xA/%ED%95%91%ED%95%91%EC%9D%B4-%EC%B9%9C%EA%B5%AC%EB%93%A4">Design</a></li>
   <li><a href="https://docs.google.com/spreadsheets/d/1JuHNzphMf3HiwtgcDRIWAFArV279GoTRCGKvZ-wtCQU/edit#gid=0">backlog</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Architecture-Design">Architecture design</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Architecture-Design">Architecture design</a></li>
   <li><a href="">feature list</a></li>
   <li><a href="">API list</a></li>
   <li><a href="">EERD</a></li>
@@ -21,8 +21,8 @@
 <h1>컨벤션</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Naming-Convention">Naming Convention</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Commit-Convention">Commit Convention</a></li>
-  <li><a href="">Git branch strategy</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Commit-Convention">Commit Convention</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Git-Branch-Strategy">Git Branch Strategy</a></li>
 </ul>
 <h1>스프린트</h1>
 
@@ -31,7 +31,7 @@
 
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/week1_스프린트">week1</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Week2_스프린트">week2</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/week2_스프린트">week2</a></li>
   <li><a href="">week3</a></li>
   <li><a href="">week4</a></li>
   <li><a href="">week5</a></li>
@@ -46,7 +46,7 @@
 <summary>weeks</summary> 
 
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Week1-회고록">week1</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Week1-회고록">week1</a></li>
   <li><a href="">week2</a></li>
   <li><a href="">week3</a></li>
   <li><a href="">week4</a></li>
@@ -62,7 +62,7 @@
 <summary>weeks</summary> 
 
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/Week1-회고록">week1</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Week1-회고록">week1</a></li>
   <li><a href="">week2</a></li>
   <li><a href="">week3</a></li>
   <li><a href="">week4</a></li>
