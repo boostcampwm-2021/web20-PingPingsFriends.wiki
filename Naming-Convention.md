@@ -10,4 +10,4 @@
     - 일반적으로 소문자
     - 컴포넌트에 해당하면 파스칼케이스
 - 상수명 : 문자는 모두 대문자, 띄어쓰기는 언더스코어 ex) COLOR_RED
-- ESLint, Prettier
+- Prettier
