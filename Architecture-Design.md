@@ -1,1 +1,1 @@
-.
+![시스템구성도](https://user-images.githubusercontent.com/58130501/139613318-cf7753c6-00ee-4da5-96a5-15ce0b545580.png)
