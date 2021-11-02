@@ -91,6 +91,7 @@
 <summary>2주차</summary>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_01_스크럼">20211101</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_02_스크럼">20211102</a></li>
 </ul>
 
 </details>
