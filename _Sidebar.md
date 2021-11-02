@@ -16,7 +16,7 @@
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Architecture-Design">Architecture design</a></li>
   <li><a href="">feature list</a></li>
   <li><a href="">API list</a></li>
-  <li><a href="">EERD</a></li>
+  <li><a href="https://www.erdcloud.com/d/v2ewhwkiv6nFPMqPY">EERD</a></li>
 </ul>
 <h1>컨벤션</h1>
 <ul>
