@@ -20,7 +20,7 @@
     prettier --write .
     
     // prettier 전역으로 깔리지 않았을때
-    ./node_modules/.bin/prettier --write .env
+    ./node_modules/.bin/prettier --write .
     ```
 
 
