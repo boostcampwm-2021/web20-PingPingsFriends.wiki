@@ -13,6 +13,16 @@
     footer
     Closes/Resolves: #issueNumber
     ```
+- 커밋 전에 포메팅 확인
+    
+    ```bash
+    // 모든 파일 포메팅 cli
+    prettier --write .
+    
+    // prettier 전역으로 깔리지 않았을때
+    ./node_modules/.bin/prettier --write .env
+    ```
+
 
 ### PR 컨벤션
 
