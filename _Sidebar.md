@@ -93,7 +93,7 @@
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_01_스크럼">20211101</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_02_스크럼">20211102</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_03_스크럼">20211103</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_04_스크럼">20211103</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_04_스크럼">20211104</a></li>
 </ul>
 
 </details>
