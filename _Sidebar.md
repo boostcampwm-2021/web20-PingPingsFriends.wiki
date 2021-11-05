@@ -96,4 +96,18 @@
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_04_스크럼">20211104</a></li>
 </ul>
 
+<h1>데모 영상</h1>
+
+<details> 
+<summary>weeks</summary> 
+
+<ul>
+  <li><a href="https://youtu.be/ThjM0LgpF1U">week2</a></li>
+  <li><a href="">week3</a></li>
+  <li><a href="">week4</a></li>
+  <li><a href="">week5</a></li>
+  <li><a href="">week6</a></li>
+</ul>
+
+</details>
 </details>
