@@ -102,6 +102,7 @@
 <summary>3주차</summary>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_08_스크럼">20211108</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_10_스크럼">20211110</a></li>
 </ul>
 
 </details>
