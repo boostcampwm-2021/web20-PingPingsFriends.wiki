@@ -11,3 +11,20 @@
     - 컴포넌트에 해당하면 파스칼케이스
 - 상수명 : 문자는 모두 대문자, 띄어쓰기는 언더스코어 ex) COLOR_RED
 - Prettier
+
+### TypeScript
+
+배열 : `Array<string>` || `string[]`
+
+```tsx
+const dataList: Array<string> = ['asdfff','dff']
+const dataList: string[] = ['asdfff','dff'] // 이걸로~
+```
+
+[Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html)
+
+- 타입이나 인터페이스는 파스칼케이스
+
+styled-component
+
+- 네이밍 컨밴션 `StyledComponentDiv` : 컴포넌트명과 실제 html 태그명을 붙여서 쓴다
