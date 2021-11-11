@@ -28,3 +28,11 @@ const dataList: string[] = ['asdfff','dff'] // 이걸로~
 styled-component
 
 - 네이밍 컨밴션 `StyledComponentDiv` : 컴포넌트명과 실제 html 태그명을 붙여서 쓴다
+
+DB 컨벤션
+
+---
+
+SQL 키워드 예약어는 대문자로 작성
+
+테이블명, 컬럼명 등은 소문자로.
