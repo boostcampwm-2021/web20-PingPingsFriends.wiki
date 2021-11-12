@@ -116,7 +116,7 @@
 
 <ul>
   <li><a href="https://youtu.be/ThjM0LgpF1U">week2</a></li>
-  <li><a href="">week3</a></li>
+  <li><a href="https://youtu.be/jFk_mf5k_mQ">week3</a></li>
   <li><a href="">week4</a></li>
   <li><a href="">week5</a></li>
   <li><a href="">week6</a></li>
