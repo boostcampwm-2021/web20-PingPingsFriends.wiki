@@ -64,7 +64,7 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Week1-회고록">week1</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/Week2-피어-세션">week2</a></li>
-  <li><a href="">week3</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-PingPingsFriends/wiki/week3-피어-세션">week3</a></li>
   <li><a href="">week4</a></li>
   <li><a href="">week5</a></li>
   <li><a href="">week6</a></li>
