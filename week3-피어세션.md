@@ -14,7 +14,7 @@
     - jsx가 실제 돔과 달라진다. 라는 단점이 있을 수 있다.
 3. 불투명도 - backdrop filter
 4. 시간 동기화
-    - sse 서버에서
+    - server send event 서버에서
 
 ## web20 - 핑핑이 친구들
 
