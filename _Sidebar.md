@@ -84,7 +84,6 @@
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_10_28_스크럼">20211028</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_10_29_스크럼">20211029</a></li>
 </ul>
-
 </details>
 
 <details>
@@ -95,7 +94,6 @@
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_03_스크럼">20211103</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_04_스크럼">20211104</a></li>
 </ul>
-
 </details>
 
 <details>
@@ -106,7 +104,16 @@
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_10_스크럼">20211110</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_11_스크럼">20211111</a></li>
 </ul>
+</details>
 
+<details>
+<summary>3주차</summary>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_06_스크럼">20211116</a></li>
+  <li><a href="">20211117</a></li>
+  <li><a href="">20211118</a></li>
+  <li><a href="">20211119</a></li>
+</ul>
 </details>
 
 <h1>데모 영상</h1>
