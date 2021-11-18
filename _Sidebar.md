@@ -111,8 +111,7 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_16_스크럼">20211116</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_17_스크럼">20211117</a></li>
-  <li><a href="">20211118</a></li>
-  <li><a href="">20211119</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_18_스크럼">20211118</a></li>
 </ul>
 </details>
 
