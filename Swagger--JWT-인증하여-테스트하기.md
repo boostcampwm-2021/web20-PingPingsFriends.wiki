@@ -14,7 +14,7 @@
 <br/>
 <br/>
 
-#### 4. 로그인 확인
+#### 4. 로그인 확인 [Authorize] 버튼의 아이콘이 잠겨있음.
 
    <img width="439" alt="화면 캡처 2021-11-20 175952" src="https://user-images.githubusercontent.com/58130501/142728859-d0192305-dfcc-46be-a431-72996a3958aa.png">
    <img width="973" alt="화면 캡처 2021-11-20 180035" src="https://user-images.githubusercontent.com/58130501/142728900-dc6c0b3c-7a2a-4676-ad3c-87202d09b6ae.png">
