@@ -38,3 +38,10 @@ select문을 이용하여 자신 table의 이름 변경 가능, 서브쿼리나 
 ![image](https://user-images.githubusercontent.com/58130501/142908305-b049fb00-56bf-47f1-8fd1-22f759ca7f2e.png)
 
 짜기 쉬움, 대신 다른 코드 형식에서 벗어남.
+
+<br/>
+<br/>
+
+참고 자료
+---
+https://github.com/typeorm/typeorm/issues/1822
