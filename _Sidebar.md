@@ -118,7 +118,7 @@
 <details>
 <summary>5주차</summary>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_13_스크럼">20211123</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_23_스크럼">20211123</a></li>
 </ul>
 </details>
 
