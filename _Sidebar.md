@@ -1,5 +1,6 @@
 <h1><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki">Home</a></h1>
 
+<h1><a href="http://pingpingsfriends.ga/">배포링크</a></h1>
 <h1>그라운드 룰</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/행동규범">행동규범</a></li>
