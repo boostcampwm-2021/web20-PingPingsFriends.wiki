@@ -8,9 +8,9 @@ NestJs로 부하테스트를 하는 중, 성능 개선 방안을 생각해보던
 
 예를 들면, 하나의 테스크에 커넥션이 2개가 필요한데, 커넥션 풀의 최대 커넥션이 1개라면 다른 1개의 커넥션이 생길 때까지 기다리게 되기 때문이다.
 
-NestJs의 커넥션 연결 방식을 알아봤는데, getConnection(), createConnection(), getRepository(), getManager() 이 커넥션 객체를 사용하는 것이다.
+TypeORM의 커넥션 연결 방식을 알아봤는데, getConnection(), createConnection(), getRepository(), getManager() 이 커넥션 객체를 사용하는 것이다.
 
-그리고 MySQL Driver의 `Connection Pool`의 `size` 기본값은 `10`이고, typeorm은 하나의 테스크/트랜잭션이 끝나면 커넥션을 알아서 반환하므로, 커넥션을 따로 관리할 필요가 없어 보인다. 
+그리고 MySQL Driver의 `Connection Pool`의 `size` 기본값은 `10`이고, 커넥션을 사용하지 않으면 풀로 반환하므로, 커넥션을 따로 관리할 필요가 없어 보인다. 
 
 `{extra: connectionLimit: n}` 의 옵션 설정으로 커넥션 풀의 사이즈를 정할 수 있는데, 이 사이즈를 조절하므로써 성능 개션의 여지도 보인다. 
 
