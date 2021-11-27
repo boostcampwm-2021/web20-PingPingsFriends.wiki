@@ -12,8 +12,10 @@ NestJs의 커넥션 연결 방식을 알아봤는데, getConnection(), createCon
 
 그리고 MySQL Driver의 `Connection Pool`의 `size` 기본값은 `10`이고, typeorm은 하나의 테스크/트랜잭션이 끝나면 커넥션을 알아서 반환하므로, 커넥션을 따로 관리할 필요가 없어 보인다. 
 
-또한 `{extra: connectionLimit: n}` 의 옵션 설정으로 커넥션 풀의 사이즈를 정할 수 있는데, 이 사이즈를 조절하므로써 성능 개션의 여지도 보인다. 
+`{extra: connectionLimit: n}` 의 옵션 설정으로 커넥션 풀의 사이즈를 정할 수 있는데, 이 사이즈를 조절하므로써 성능 개션의 여지도 보인다. 
+
+queryRunner 는 별도의 커넥션을 생성하여 사용한다고 한다. 하지만 이는 수동으로 release 해줬으므로 큰 문제가 없어보인다.
 
 또한, 일정 시간 이상 수행한 쿼리는 캐시 옵션을 활성화하여 성능을 개선할 수 있는 것으로 보인다.
 
-관련 자료 : [typeorm](https://github.com/typeorm/typeorm/blob/master/docs/connection-options.md#common-connection-options), [mysql](https://github.com/mysqljs/mysql#pool-options), [cache](https://github.com/typeorm/typeorm/blob/master/docs/caching.md)
+관련 자료 : [typeorm](https://github.com/typeorm/typeorm/blob/master/docs/connection-options.md#common-connection-options), [mysql](https://github.com/mysqljs/mysql#pool-options), [cache](https://github.com/typeorm/typeorm/blob/master/docs/caching.md), [connection 모니터링](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=jevida&logNo=221249096145)
