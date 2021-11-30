@@ -126,7 +126,7 @@
 </details>
 
 <details>
-<summary>5주차</summary>
+<summary>6주차</summary>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web20-SpongeBob/wiki/2021_11_30_스크럼">20211130</a></li>
 </ul>
